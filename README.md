@@ -1,3 +1,3 @@
 # Taller GitHub
-Autor: Tu Nombre
+Autor: Karen Centeno
 Descripción: Proyecto para practicar Git y GitHub.
